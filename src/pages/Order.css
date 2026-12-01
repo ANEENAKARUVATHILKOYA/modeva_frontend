@@ -1,0 +1,390 @@
+
+.orders-page {
+  width: 90%;
+  max-width: 1200px;
+  margin: 35px auto 80px;
+  min-height: 60vh;
+}
+
+.orders-breadcrumb {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.orders-breadcrumb a {
+  color: #777;
+  text-decoration: none;
+}
+
+.orders-breadcrumb a:hover {
+  color: #000;
+}
+
+.orders-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+  gap: 15px;
+}
+
+.orders-heading h1 {
+  font-size: 36px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.orders-heading p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+}
+
+.orders-count {
+  background: #f0f0f0;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.order-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.order-card-header {
+  padding: 22px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.order-header-info {
+  display: flex;
+  gap: 65px;
+  flex-wrap: wrap;
+}
+
+.order-label {
+  color: #888;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.order-header-info h3 {
+  font-size: 16px;
+  margin: 7px 0 0;
+}
+
+.order-header-info p {
+  font-size: 14px;
+  margin: 7px 0 0;
+  color: #333;
+}
+
+.order-status {
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: #fff3dc;
+  color: #9a6500;
+}
+
+.order-status.placed {
+  background: #e8f2ff;
+  color: #2563a6;
+}
+
+.order-status.processing {
+  background: #fff3dc;
+  color: #9a6500;
+}
+
+.order-status.shipped {
+  background: #eee9ff;
+  color: #6741a5;
+}
+
+.order-status.delivered {
+  background: #e4f5e9;
+  color: #267342;
+}
+
+.order-status.cancelled {
+  background: #ffe8e8;
+  color: #c03939;
+}
+
+.order-card-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 25px;
+}
+
+.order-summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.order-summary-item span {
+  color: #888;
+  font-size: 12px;
+}
+
+.order-summary-item strong {
+  font-size: 15px;
+}
+
+.view-order-button {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 10px 17px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.2s;
+}
+
+.view-order-button:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.view-order-button span {
+  font-size: 18px;
+}
+
+.order-details {
+  padding: 24px 25px;
+  border-top: 1px solid #eee;
+  background: #fff;
+}
+
+.order-details h4 {
+  font-size: 17px;
+  margin: 0 0 20px;
+}
+
+.order-product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product-info h5 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.order-product-info p {
+  color: #777;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.order-product-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.order-product-price span {
+  color: #777;
+  font-size: 12px;
+}
+
+.order-product-price strong {
+  font-size: 14px;
+}
+
+.order-details-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 22px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.orders-message {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.orders-message p {
+  color: #777;
+}
+
+.orders-message.error p {
+  color: #c03939;
+}
+
+.orders-message button {
+  padding: 11px 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.orders-empty {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.empty-order-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.empty-order-icon span {
+  font-size: 38px;
+}
+
+.orders-empty h2 {
+  font-size: 25px;
+  margin: 0 0 10px;
+}
+
+.orders-empty p {
+  color: #777;
+  max-width: 400px;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.shop-orders-button {
+  background: #000;
+  color: #fff;
+  padding: 13px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 15px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.shop-orders-button:hover {
+  background: #333;
+}
+
+.orders-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+}
+
+.orders-footer a {
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+}
+
+@media (max-width: 650px) {
+  .orders-page {
+    width: 92%;
+    margin-top: 25px;
+  }
+
+  .orders-heading h1 {
+    font-size: 27px;
+  }
+
+  .order-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .order-header-info {
+    gap: 20px;
+  }
+
+  .order-card-summary {
+    padding: 18px;
+    flex-wrap: wrap;
+  }
+
+  .view-order-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .order-details {
+    padding: 18px;
+  }
+
+  .order-product {
+    align-items: flex-start;
+  }
+
+  .order-product-price {
+    min-width: 95px;
+  }
+}
+
+@media (max-width: 400px) {
+  .order-header-info {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .order-product {
+    flex-direction: column;
+  }
+
+  .order-product-price {
+    align-items: flex-start;
+  }
+}
